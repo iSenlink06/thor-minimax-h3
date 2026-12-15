@@ -10,7 +10,7 @@
 > [Minimax-H3-on-thor-u](https://github.com/souyou233/Minimax-H3-on-thor-u)（H3 视频）与
 > [Qwen-Image-on-thor-u](https://github.com/souyou233/Qwen-Image-on-thor-u)（Qwen-Image 2.1 图片，
 > 共用同一 cu130 运行时）。
-> 共用底座（compat + runtime）见 [thor-fp8-llm docs/11](https://github.com/isenlink/thor-fp8-llm/tree/main/docs/11-cuda132-shared-base)。
+> 共用底座（compat + runtime）见 thor-fp8-llm docs/11。
 
 ---
 
@@ -72,7 +72,7 @@ git clone https://github.com/Comfy-Org/ComfyUI  # 切 0.38
 
 ---
 
-## 4. 实测数据（Thor02:8189，验证口径）
+## 4. 实测数据（:8189，验证口径）
 
 | 配置 | CUDA | 8 步生产 LoRA 单段 | 相对 sd.cpp |
 |---|---|---|---|
@@ -106,7 +106,7 @@ git clone https://github.com/Comfy-Org/ComfyUI  # 切 0.38
 
 ---
 
-## 7. 附录：Thor05 独立验证（另一块板，2026-10-21）
+## 7. 附录：独立验证（另一块板，2026-10-21）
 
 在 Thor05（同代 Thor，与 Thor02 独立）上，另两步独立验证同样支持本线方法：
 

@@ -1,4 +1,4 @@
-# Thor05 CUDA13 Comfy deployment kit (2026-10-21)
+# CUDA13 Comfy deployment kit (2026-10-21)
 
 ## Scope
 

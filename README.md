@@ -4,8 +4,8 @@
 
 | 你想要 | 去哪 |
 |---|---|
-| **新访问者：直接走当前推荐线（tela，5.17s 音视频生成 52s 端到端）** | [TL;DR · 当前推荐](#-当前推荐tela-线768448--124-帧--517-s-片--8-步-turbo-lora) → [Release `tela-v0.5.1-cu135-thor-sm110`](https://github.com/isenlink/thor-minimax-h3/releases/tag/tela-v0.5.1-cu135-thor-sm110) → 分支 [`tela-thor-sm110-cu135`](https://github.com/isenlink/thor-minimax-h3/tree/tela-thor-sm110-cu135)（全套脚本/文档/权重坐标） |
-| 历史线（sd.cpp 二进制，视频+图片两条，后台批量出片） | [TL;DR · 历史线](#-历史线sdcpp864480--56124-帧--8-步stable-diffusioncpp) → [预编译二进制快速开始](docs/05-prebuilt-binary/prebuilt-binary-quickstart.md) → [Releases](https://github.com/isenlink/thor-minimax-h3/releases) |
+| **新访问者：直接走当前推荐线（tela，5.17s 音视频生成 52s 端到端）** | [TL;DR · 当前推荐](#-当前推荐tela-线768448--124-帧--517-s-片--8-步-turbo-lora) → Release `tela-v0.5.1-cu135-thor-sm110` → 分支 `tela-thor-sm110-cu135`（全套脚本/文档/权重坐标） |
+| 历史线（sd.cpp 二进制，视频+图片两条，后台批量出片） | [TL;DR · 历史线](#-历史线sdcpp864480--56124-帧--8-步stable-diffusioncpp) → [预编译二进制快速开始](docs/05-prebuilt-binary/prebuilt-binary-quickstart.md) → Releases |
 | 视频线（MiniMax-H3 带音轨）下载即用 | [docs/02 quickstart](docs/02-h3-video-audio/minimax-h3-quickstart.md) |
 | 图片线（Z-Image-Turbo 文生图，可与常驻 LLM 共存）下载即用 | [docs/07 quickstart](docs/07-z-image/z-image-quickstart.md) |
 | CUDA 13 前向兼容提速线（ComfyUI cu130，3.63×） | [docs/08](docs/08-cuda13-forward-compat/README.md) |
@@ -52,7 +52,7 @@
 | 显存池 | **51.0 GiB**（`nr_hugepages=26112`），DiT + Qwen3-VL 32B 双常驻，新 Prompt 编码仅 0.30 s |
 | 温度 | 全程 52–53 °C（被动散热，无压力） |
 | 音轨 | 与视频同步产出，无需二次配音 |
-| 完整性能表 | 见分支 [`tela-thor-sm110-cu135`](https://github.com/isenlink/thor-minimax-h3/tree/tela-thor-sm110-cu135) · `docs/thor-u-port/README.md` |
+| 完整性能表 | 见分支 `tela-thor-sm110-cu135` · `docs/thor-u-port/README.md` |
 
 ### 📦 历史线：sd.cpp（`864×480` · 56/124 帧 · 8 步，`stable-diffusion.cpp`）
 
@@ -74,13 +74,13 @@
 
 > **🚀 当前推荐：tela 线（2026-12-10）** — `sfumato-ai/tela` v0.5.1 引擎移植到 Thor sm_110，
 > 纯 INT8 + tcgen05 张量核心，**比 sd.cpp 快 3×**（5.17s 音视频生成 52.16s 端到端）。
-> 预编译二进制见 [Releases · tela-v0.5.1-cu135-thor-sm110](https://github.com/isenlink/thor-minimax-h3/releases/tag/tela-v0.5.1-cu135-thor-sm110)，
-> 全套脚本/文档/权重坐标见分支 [`tela-thor-sm110-cu135`](https://github.com/isenlink/thor-minimax-h3/tree/tela-thor-sm110-cu135)。
+> 预编译二进制见 Releases · tela-v0.5.1-cu135-thor-sm110，
+> 全套脚本/文档/权重坐标见分支 `tela-thor-sm110-cu135`。
 > **新访问者直接走这条线即可。**
 >
 > ---
 >
-> **📦 历史线：sd.cpp（stable-diffusion.cpp，2026-09）** — 早期交叉编译路线，两条线共用同一个二进制（`sd-cli`，见 [Releases](https://github.com/isenlink/thor-minimax-h3/releases)）。
+> **📦 历史线：sd.cpp（stable-diffusion.cpp，2026-09）** — 早期交叉编译路线，两条线共用同一个二进制（`sd-cli`，见 Releases）。
 > 先读 [05 预编译二进制](docs/05-prebuilt-binary/prebuilt-binary-quickstart.md) 下载上板，再按你要的线走对应 quickstart。
 >
 > **⚡ GitHub 下载慢/不通时，走百度网盘镜像**（`sd-cpp-thor-sm101-20260917.tar.gz`，111 MB，内容 = sd-cli + sd-server + SHA256SUMS）：

@@ -1,4 +1,4 @@
-# Thor05 CUDA13：本地模型需求与速度配对结果
+# CUDA13：本地模型需求与速度配对结果
 
 日期：2026-10-21。仅 Thor05，原 6.1.119-rt45-prod-rt-tegra 内核、nvgpu、系统 libnvrm 不变。
 
